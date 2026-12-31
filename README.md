@@ -1,6 +1,6 @@
 # PieBooks
 
-Bookkeeping that shows where your business stands. A simple app for freelancers and small service businesses, for Windows and Android.
+**Take control of your finances.** Cash flow, accounts and dues in one place, on your own device. A simple bookkeeping app for freelancers and small service businesses, for Windows and Android.
 
 **[Download the latest version](https://github.com/habibur5955/piebooks-releases/releases/latest)**
 
@@ -64,9 +64,10 @@ You can work without internet. Changes are sent the next time you are online.
 - **New entry** is for money in, money out, and transfers between your accounts.
 - When a client has not paid yet, set the status to **Pending**. It waits in **Dues** until you press **Record payment**. Part payments work too.
 - **People and jobs** has a page for every client, with everything they ever paid.
-- **Reports** covers a month, quarter, half-year or year, and saves it as PDF or CSV.
+- **Reports** covers a month, quarter, half-year, year or the last 3 to 24 months, and saves it as PDF or CSV.
 - **Finance** reminds you of renewals, such as domains and tools you pay for, also for clients.
-- On the Dashboard, tap a figure to see what is behind it.
+- On the Dashboard and in Reports, tap a figure to see what is behind it.
+- Right-click almost anything for its quick actions. On a phone, press and hold.
 
 ![What is behind a figure](pictures/explore.png)
 
