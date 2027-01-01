@@ -64,7 +64,7 @@ You can work without internet. Changes are sent the next time you are online.
 
 - **New entry** is for money in, money out, and transfers between your accounts.
 - When a client has not paid yet, set the status to **Pending**. It waits in **Dues** until you press **Record payment**. Part payments work too.
-- **People** has a page for every client, with everything they ever paid.
+- **Clients** and **Team** hold a page for everyone you work with: what they paid or were paid, what is open, their projects, tasks and notes.
 - **Reports** covers a month, quarter, half-year, year, the last 3 to 24 months or any months you choose, and saves it as PDF or CSV.
 - **Finance** reminds you of renewals, such as domains and tools you pay for, also for clients.
 - On the Dashboard and in Reports, tap a figure to see what is behind it.
@@ -79,9 +79,11 @@ You can work without internet. Changes are sent the next time you are online.
 - **Today** gathers what needs you now: tasks, follow-ups, payments and renewals.
 - **Leads** are people who may hire you. Keep notes, set the next step, and move them along your own stages. When one says yes, press **Won**: they become a client, with their first project.
 - **Projects** have a price, payment parts such as half now and half at the end, tasks and notes. A part goes into **Dues** when you ask for it, or when you mark the project delivered.
-- **Tasks** are for you or your team, and can repeat. The calendar shows everything with a date.
+- **Tasks** are for you or your team. Drag them across the board: to do, in progress, waiting, to check, done. A task can have steps, notes, links and a date, and can repeat. The calendar shows everything with a date.
 
-**Leads from a form, and pages for your team.** These need a small web address of your own, called a hub, that is awake when your devices are not. It is optional. With it you can share a form, put it on your website, receive leads from other services through a webhook, and give a team member a private link to their own tasks. The hub never gets your books. [Contact us](https://slashpie.com/contact/) to set one up.
+**Email from your own address.** Under **Settings > Connections > Email**, choose who hosts your email and enter your address and its password. Then send clients a welcome, a payment reminder or a receipt, and invite your team. You see each email before it goes, and can change the templates. The password stays on your device.
+
+**Leads from a form, and pages for your team.** These need a small web address of your own, called a hub, that is awake when your devices are not. It is optional. With it you can share a form, put it on your website, receive leads from other services through a webhook, and give a team member a login, or just a private link, to their own tasks. On that page they tick off steps, move tasks along, write updates and add tasks. What is ready for you to look at waits under **To check**. The hub never gets your books. [Contact us](https://slashpie.com/contact/) to set one up.
 
 ## Updates, backups and removing PieBooks
 
@@ -93,7 +95,7 @@ You can work without internet. Changes are sent the next time you are online.
 
 ## Questions
 
-**Who can see my books?** Only you. They are on your own devices, and in your private repo if you connect one. There is no PieBooks account and no PieBooks server. A team member with a private link sees only their own tasks, and what you owe them if you turn that on.
+**Who can see my books?** Only you. They are on your own devices, and in your private repo if you connect one. There is no PieBooks account and no PieBooks server. A team member with a login or a private link sees only their own tasks, with their notes and the project's name. They never see prices or payments, except what you owe them if you turn that on.
 
 **Can I use it without GitHub?** Yes, on one device.
 
