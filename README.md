@@ -13,8 +13,9 @@
 3. [Start your books](#start-your-books)
 4. [Use the same books on your phone and PC](#use-the-same-books-on-your-phone-and-pc)
 5. [Every day](#every-day)
-6. [Updates, backups and removing PieBooks](#updates-backups-and-removing-piebooks)
-7. [Questions](#questions)
+6. [Clients and work](#clients-and-work)
+7. [Updates, backups and removing PieBooks](#updates-backups-and-removing-piebooks)
+8. [Questions](#questions)
 
 ## Install on Windows
 
@@ -63,13 +64,24 @@ You can work without internet. Changes are sent the next time you are online.
 
 - **New entry** is for money in, money out, and transfers between your accounts.
 - When a client has not paid yet, set the status to **Pending**. It waits in **Dues** until you press **Record payment**. Part payments work too.
-- **People and jobs** has a page for every client, with everything they ever paid.
-- **Reports** covers a month, quarter, half-year, year or the last 3 to 24 months, and saves it as PDF or CSV.
+- **People** has a page for every client, with everything they ever paid.
+- **Reports** covers a month, quarter, half-year, year, the last 3 to 24 months or any months you choose, and saves it as PDF or CSV.
 - **Finance** reminds you of renewals, such as domains and tools you pay for, also for clients.
 - On the Dashboard and in Reports, tap a figure to see what is behind it.
+- One payment for two things: open the entry and press **Split**. Money that went back: press **Refund**.
+- When a month is finished, close it in **Settings > Your business**, so nothing in it changes by accident.
 - Right-click almost anything for its quick actions. On a phone, press and hold.
 
 ![What is behind a figure](pictures/explore.png)
+
+## Clients and work
+
+- **Today** gathers what needs you now: tasks, follow-ups, payments and renewals.
+- **Leads** are people who may hire you. Keep notes, set the next step, and move them along your own stages. When one says yes, press **Won**: they become a client, with their first project.
+- **Projects** have a price, payment parts such as half now and half at the end, tasks and notes. A part goes into **Dues** when you ask for it, or when you mark the project delivered.
+- **Tasks** are for you or your team, and can repeat. The calendar shows everything with a date.
+
+**Leads from a form, and pages for your team.** These need a small web address of your own, called a hub, that is awake when your devices are not. It is optional. With it you can share a form, put it on your website, receive leads from other services through a webhook, and give a team member a private link to their own tasks. The hub never gets your books. [Contact us](https://slashpie.com/contact/) to set one up.
 
 ## Updates, backups and removing PieBooks
 
@@ -81,7 +93,7 @@ You can work without internet. Changes are sent the next time you are online.
 
 ## Questions
 
-**Who can see my books?** Only you. They are on your own devices, and in your private repo if you connect one. There is no PieBooks account and no PieBooks server.
+**Who can see my books?** Only you. They are on your own devices, and in your private repo if you connect one. There is no PieBooks account and no PieBooks server. A team member with a private link sees only their own tasks, and what you owe them if you turn that on.
 
 **Can I use it without GitHub?** Yes, on one device.
 
